@@ -22,4 +22,4 @@ proof of an accepted online-judge submission or a contest rating.
 - [ ] Review all tracked files and commit history for secrets or proprietary content **before** publishing
 - [ ] Current Python solution file count recounted
 - [ ] Online-judge accepted count and contest rating verified against public profiles
-- [ ] CV updated only after proof is available
+- [ ] Public progress claims updated only after verification
