@@ -16,15 +16,11 @@ tracked Python practice files in `python/`. The script prints JSON and
 explicitly reports the online-judge accepted count and contest rating as
 **unverified**; it does not authenticate against LeetCode or Codeforces.
 
-Repository visibility was verified as **public** on 25 November 2026. Recruiters can inspect the solution sources, but online-judge acceptance still requires separate submission records.
+Repository visibility was verified as **public** on 25 November 2026. Readers can inspect the solution sources, but online-judge acceptance still requires separate submission records.
 
 ## Solution index
 
 Browse the [Python practice folder](python/) for individual implementations, or run applicable solutions/tests locally. Automated acceptance verification has **not** been established for all files.
-
-## CV wording
-
-`DSA Practice — 27 publicly inspectable Python solution files spanning arrays, hashing, trees, graphs and algorithmic problem solving.`
 
 Only state “27 problems solved/accepted” if the online judge submission records confirm that count.
 
