@@ -7,9 +7,9 @@ solving, or an accepted online-judge submission.
 
 ## Folder organization
 
-- [`python/`](python/) — earlier retained practice files. **Independent
+- [`python/`](python/) — **27** earlier retained Python files from September and October 2026. **Independent
   completion and online-judge acceptance are not yet verified** for each file.
-- [`reference/`](reference/) — **58** LinkCode-marked solutions with recorded
+- [`reference/`](reference/) — **80** LinkCode-marked solutions with recorded
   sync dates of **30 November or 1 December 2026**, separated for study and
   independent re-solving. Moving them does not change or erase their authorship
   history.
@@ -33,7 +33,7 @@ No contest rating is claimed until a public profile verifies it.
 
 ## Maintenance and provenance
 
-The migration of the 58 dated LinkCode files was reviewed using their
+The migration of the 80 dated LinkCode files was reviewed using their
 `Synced by: LinkCode` and `Date:` metadata; files were relocated without
 changing source content. Git history remains available for inspection.
 
