@@ -1,54 +1,46 @@
-# DSA Grind — Python Algorithm Practice
+# DSA Grind — Algorithm Practice and Study References
 
-Personal data structures and algorithms practice repository. Python solutions are synchronized via LinkCode.
+This repository contains algorithm implementations and study material.
+Some files were synchronized from LeetCode through LinkCode. A sync marker
+does not, by itself, establish original authorship, independent problem
+solving, or an accepted online-judge submission.
 
-## Synced solutions versus independent practice
+## Folder organization
 
-The `python/` directory contains files synchronized by LinkCode; synchronization
-alone does **not** demonstrate independent problem solving or an accepted
-online-judge submission. The repository previously counted 27 files on
-25 November 2026, which is a historical snapshot, not the current count.
+- [`python/`](python/) — earlier retained practice files. **Independent
+  completion and online-judge acceptance are not yet verified** for each file.
+- [`reference/`](reference/) — **58** LinkCode-marked solutions with recorded
+  sync dates of **30 November or 1 December 2026**, separated for study and
+  independent re-solving. Moving them does not change or erase their authorship
+  history.
 
-A migration helper identifies files **first added on or after 30 November 2026**
-that explicitly contain the `Synced by: LinkCode` marker. It prints a dry run
-by default; applying it moves only those files into `reference/`.
-Older or modified files require separate manual review before they can be
-described as independently solved.
+The repository previously contained 27 Python files on 25 November 2026.
+That number is a historical file-count snapshot, **not** a verified personal
+accepted-submission total. Earlier LinkCode-marked files remain under
+`python/` until individually reviewed.
 
-```bash
-python scripts/separate_synced_references.py
-python scripts/separate_synced_references.py --apply
-git diff --cached --stat
-git commit -m "Separate recently synced reference solutions"
-git push
-```
+## Practice and verification
 
-After migration, `reference/` denotes synced study material, **not** proof
-of who authored or solved it. Only claim independent solutions when you can
-substantiate them through your own work and submission records.
+For an independent solution, work through the problem before viewing an
+editorial or reference answer. Record the problem URL, language, date, approach,
+complexity, and (when available) the accepted submission link. Problems learned
+from references should be solved again from scratch without looking at the
+stored answer.
 
-## Public repository evidence (verified 25 November 2026)
+Run `python scripts/count_solutions.py` for tracked Python file counts
+by folder. This is not a LeetCode/Codeforces accepted-submission verifier.
+No contest rating is claimed until a public profile verifies it.
 
-- **27 Python solution files** counted in the public repository's `main` branch under `python/` on 25 November 2026 (GitHub recursive repository tree; 27 tracked `.py` files, none truncated).
-- Topics represented include arrays, hashing, two pointers, sliding window, trees, graphs, dynamic programming, sorting and string processing.
-- Files are source-code practice evidence. **27 files does not independently prove 27 accepted online-judge submissions.**
-- **No LeetCode/Codeforces contest rating is claimed here.** Add a verified public contest profile and rating only once available.
+## Maintenance and provenance
 
-## Reproducible local file count
+The migration of the 58 dated LinkCode files was reviewed using their
+`Synced by: LinkCode` and `Date:` metadata; files were relocated without
+changing source content. Git history remains available for inspection.
 
-Run `python scripts/count_solutions.py` from the repository root to count
-tracked Python practice files in `python/`. The script prints JSON and
-explicitly reports the online-judge accepted count and contest rating as
-**unverified**; it does not authenticate against LeetCode or Codeforces.
+The optional migration helper
+`python scripts/separate_synced_references.py` shows a dry-run by default
+and requires `--apply` to move further newly added eligible files. Review
+each candidate before committing to avoid moving independently completed work.
 
-Repository visibility was verified as **public** on 25 November 2026. Readers can inspect the solution sources, but online-judge acceptance still requires separate submission records.
-
-## Solution index
-
-Browse the [Python practice folder](python/) for individual implementations, or run applicable solutions/tests locally. Automated acceptance verification has **not** been established for all files.
-
-Only state “27 problems solved/accepted” if the online judge submission records confirm that count.
-
-## Maintenance
-
-When new solutions are pushed, update the verified count and optionally add a per-problem entry with its problem link, submission status and test coverage.
+Do not claim that everything in `python/` was independently solved until
+there is evidence supporting that statement.
