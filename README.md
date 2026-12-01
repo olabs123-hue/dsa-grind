@@ -2,6 +2,31 @@
 
 Personal data structures and algorithms practice repository. Python solutions are synchronized via LinkCode.
 
+## Synced solutions versus independent practice
+
+The `python/` directory contains files synchronized by LinkCode; synchronization
+alone does **not** demonstrate independent problem solving or an accepted
+online-judge submission. The repository previously counted 27 files on
+25 November 2026, which is a historical snapshot, not the current count.
+
+A migration helper identifies files **first added on or after 30 November 2026**
+that explicitly contain the `Synced by: LinkCode` marker. It prints a dry run
+by default; applying it moves only those files into `reference/`.
+Older or modified files require separate manual review before they can be
+described as independently solved.
+
+```bash
+python scripts/separate_synced_references.py
+python scripts/separate_synced_references.py --apply
+git diff --cached --stat
+git commit -m "Separate recently synced reference solutions"
+git push
+```
+
+After migration, `reference/` denotes synced study material, **not** proof
+of who authored or solved it. Only claim independent solutions when you can
+substantiate them through your own work and submission records.
+
 ## Public repository evidence (verified 25 November 2026)
 
 - **27 Python solution files** counted in the public repository's `main` branch under `python/` on 25 November 2026 (GitHub recursive repository tree; 27 tracked `.py` files, none truncated).
