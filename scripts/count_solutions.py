@@ -35,8 +35,22 @@ def count_files() -> dict:
             if path.name != "__init__.py" and "__pycache__" not in path.parts
         ] if SOLUTIONS.exists() else []
         method = "filesystem_fallback"
+    try:
+        references = subprocess.run(
+            ["git", "-C", str(ROOT), "ls-files", "--", "reference"],
+            text=True, capture_output=True, check=True,
+        )
+        reference_files = [
+            ROOT / name for name in references.stdout.splitlines()
+            if name.endswith(".py") and not name.endswith("/__init__.py")
+        ]
+        reference_files = [path for path in reference_files if path.is_file()]
+    except (FileNotFoundError, subprocess.CalledProcessError):
+        reference_files = [path for path in (ROOT / "reference").rglob("*.py")
+                           if path.name != "__init__.py"] if (ROOT / "reference").exists() else []
     return {
         "practice_python_files": len(files),
+        "synced_reference_python_files": len(reference_files),
         "method": method,
         "accepted_online_judge_submissions": None,
         "contest_rating": None,
