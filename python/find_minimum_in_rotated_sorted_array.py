@@ -1,0 +1,23 @@
+# ======================================
+# LeetCode Problem: find minimum in rotated sorted array
+# Language: python3
+# Link: https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
+# Synced by: LinkCode
+# Date: 12/6/2026, 5:06:29 PM
+# ======================================
+
+
+class Solution:
+    def findMin(self, nums: List[int]) -> int:
+        left = 0
+        right = len(nums) - 1
+
+        while left < right:
+            mid = left + (right - left) // 2
+
+            if nums[mid] > nums[right]:
+                left = mid + 1
+            else:
+                right = mid
+
+        return nums[left]
