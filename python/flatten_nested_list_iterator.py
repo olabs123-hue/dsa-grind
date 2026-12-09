@@ -3,7 +3,7 @@
 # Language: python3
 # Link: https://leetcode.com/problems/flatten-nested-list-iterator/
 # Synced by: LinkCode
-# Date: 12/9/2026, 12:00:33 PM
+# Date: 12/9/2026, 12:09:12 PM
 # ======================================
 
 
